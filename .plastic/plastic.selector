@@ -1,0 +1,3 @@
+repository "Spotterrazi/Spotterrazi@20067334106633@cloud"
+  path "/"
+    smartbranch "/main"
